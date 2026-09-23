@@ -27,9 +27,9 @@ namespace M3D_ISICG
 		// ================
 
 		// ================ GL data.
-		GLuint program	 = GL_INVALID_INDEX;
-		GLuint vbo		 = GL_INVALID_INDEX;
-		GLuint vao		 = GL_INVALID_INDEX;	
+		GLuint program = GL_INVALID_INDEX;
+		GLuint vbo	   = GL_INVALID_INDEX;
+		GLuint vao	   = GL_INVALID_INDEX;
 		// ================
 
 		// ================ Settings.
