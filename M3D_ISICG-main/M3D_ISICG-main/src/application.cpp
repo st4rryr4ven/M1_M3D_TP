@@ -1,3 +1,4 @@
+#include <stdexcept>
 #include "application.hpp"
 #include "GL/gl3w.h"
 #include "define.hpp"
@@ -18,7 +19,7 @@ namespace M3D_ISICG
 		_initUI();
 		_labWorkManager.resize( p_width, p_height );
 		if ( !_labWorkManager.init() )
-			throw std::exception( "Error initaliazing _labWorkManager" );
+			throw std::runtime_error( "Error initaliazing _labWorkManager" );
 	}
 
 	Application::~Application()
@@ -66,7 +67,7 @@ namespace M3D_ISICG
 
 		std::cout << "-> Init SDL" << std::endl;
 		if ( SDL_Init( SDL_INIT_VIDEO | SDL_INIT_TIMER ) != 0 )
-			throw std::exception( SDL_GetError() );
+			throw std::runtime_error( SDL_GetError() );
 
 		SDL_GL_SetAttribute( SDL_GL_CONTEXT_FLAGS, 0 );
 		SDL_GL_SetAttribute( SDL_GL_CONTEXT_PROFILE_MASK, SDL_GL_CONTEXT_PROFILE_CORE );
@@ -89,7 +90,7 @@ namespace M3D_ISICG
 			SDL_WINDOW_SHOWN | SDL_WINDOW_OPENGL | SDL_WINDOW_ALLOW_HIGHDPI | SDL_WINDOW_RESIZABLE );
 
 		if ( _window == nullptr )
-			throw std::exception( SDL_GetError() );
+			throw std::runtime_error( SDL_GetError() );
 
 		std::cout << "Done!" << std::endl;
 	}
@@ -101,24 +102,24 @@ namespace M3D_ISICG
 		std::cout << "-> Create SDL GL context" << std::endl;
 		if ( _window == nullptr )
 		{
-			throw std::exception( "Error creating SDL_GLContext: SDL_window is null" );
+			throw std::runtime_error( "Error creating SDL_GLContext: SDL_window is null" );
 		}
 		_glContext = SDL_GL_CreateContext( _window );
 
 		if ( _glContext == nullptr )
-			throw std::exception( SDL_GetError() );
+			throw std::runtime_error( SDL_GetError() );
 
 		SDL_GL_SetSwapInterval( _vSync );
 
 		std::cout << "-> Init GL loader" << std::endl;
 		if ( gl3wInit() )
 		{
-			throw std::exception( "gl3wInit() failed" );
+			throw std::runtime_error( "gl3wInit() failed" );
 		}
 
 		if ( !gl3wIsSupported( OPENGL_VERSION_MAJOR, OPENGL_VERSION_MINOR ) )
 		{
-			throw std::exception( "OpenGL version not supported" );
+			throw std::runtime_error( "OpenGL version not supported" );
 		}
 
 #ifdef _DEBUG
@@ -140,16 +141,16 @@ namespace M3D_ISICG
 
 		if ( _window == nullptr )
 		{
-			throw std::exception( "Error initializing ImGui: SDL_window is null" );
+			throw std::runtime_error( "Error initializing ImGui: SDL_window is null" );
 		}
 		if ( _glContext == nullptr )
 		{
-			throw std::exception( "Error initializing ImGui: SDL_GLContext is null" );
+			throw std::runtime_error( "Error initializing ImGui: SDL_GLContext is null" );
 		}
 
 		std::cout << "-> Checking ImGui version" << std::endl;
 		if ( !IMGUI_CHECKVERSION() )
-			throw std::exception( "ImGui check version error" );
+			throw std::runtime_error( "ImGui check version error" );
 
 		ImGui::CreateContext();
 
@@ -163,11 +164,11 @@ namespace M3D_ISICG
 		std::cout << "-> Setup Platform/Renderer bindings" << std::endl;
 		if ( !ImGui_ImplSDL2_InitForOpenGL( _window, _glContext ) )
 		{
-			throw std::exception( "ImGui_ImplSDL2_InitForOpenGL() failed" );
+			throw std::runtime_error( "ImGui_ImplSDL2_InitForOpenGL() failed" );
 		}
 		if ( !ImGui_ImplOpenGL3_Init( GLSL_VERSION ) )
 		{
-			throw std::exception( "ImGui_ImplOpenGL3_Init() failed" );
+			throw std::runtime_error( "ImGui_ImplOpenGL3_Init() failed" );
 		}
 
 		std::cout << "Done!" << std::endl;

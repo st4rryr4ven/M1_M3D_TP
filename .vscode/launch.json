@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "M3D_ISICG",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/M3D_ISICG",
+      "cwd": "${workspaceFolder}",
+      "MIMode": "gdb"
+    }
+  ]
+}

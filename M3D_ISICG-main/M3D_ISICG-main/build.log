@@ -1,0 +1,3 @@
+[  6%] Building CXX object CMakeFiles/M3D_ISICG.dir/src/application.cpp.o
+[ 12%] Linking CXX executable M3D_ISICG
+[100%] Built target M3D_ISICG
