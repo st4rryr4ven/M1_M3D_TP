@@ -34,6 +34,10 @@ namespace M3D_ISICG
 		GLuint vboColor	   = GL_INVALID_INDEX;
 		GLuint vao	       = GL_INVALID_INDEX;
 		GLuint ebo	       = GL_INVALID_INDEX;
+		GLint  uTranslationXLoc;
+		long double _time  = 0;
+		GLfloat brightness = 1.0f;
+		GLint brightnessLoc;
 		// ================
 
 		// ================ Settings.

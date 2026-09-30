@@ -6,7 +6,7 @@
 			[
 				{
 					"build" : ".",
-					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"jsonFile" : "directory-.-f5ebdc15457944623624.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.10"
@@ -19,7 +19,7 @@
 					]
 				}
 			],
-			"name" : "Debug",
+			"name" : "",
 			"projects" : 
 			[
 				{
@@ -39,7 +39,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "M3D_ISICG::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-M3D_ISICG-Debug-187013b19038fc971383.json",
+					"jsonFile" : "target-M3D_ISICG-55d2b320bb6e2e47329f.json",
 					"name" : "M3D_ISICG",
 					"projectIndex" : 0
 				}

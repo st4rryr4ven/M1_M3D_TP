@@ -30,8 +30,8 @@ namespace M3D_ISICG
 		glClearColor( _bgColor.x, _bgColor.y, _bgColor.z, _bgColor.w );
 
 		// ===== Shaders =====
-		const std::string vertexShaderStr	= readFile( _shaderFolder + "lw1.vert" );
-		const std::string fragmentShaderStr = readFile( _shaderFolder + "lw1.frag" );
+		const std::string vertexShaderStr	= readFile( _shaderFolder + "lw2.vert" );
+		const std::string fragmentShaderStr = readFile( _shaderFolder + "lw2.frag" );
 
 		const GLuint vertexShader	= glCreateShader( GL_VERTEX_SHADER );
 		const GLuint fragmentShader = glCreateShader( GL_FRAGMENT_SHADER );
@@ -85,8 +85,8 @@ namespace M3D_ISICG
 		glDeleteShader( vertexShader );
 		glDeleteShader( fragmentShader );
 
-		float uTranslationXLoc = glGetUniformLocation( program, "uTranslationX" );
-		glProgramUniform1f( program, uTranslationXLoc, 0.5f );
+		uTranslationXLoc = glGetUniformLocation( program, "uTranslationX" );
+		brightnessLoc = glGetUniformLocation( program, "brightness" );
 
 		// ===== Données CPU =====
 		positionTriangle = { Vec2f( -0.5f, 0.5f ), Vec2f( 0.5f, 0.5f ),
@@ -129,7 +129,10 @@ namespace M3D_ISICG
 		return true;
 	}
 
-	void LabWork2::animate( const float p_deltaTime ) {}
+	void LabWork2::animate( const float p_deltaTime ) {
+	glProgramUniform1f( program, uTranslationXLoc, static_cast<float>( glm::sin( _time ) ) * 0.5f );
+	_time += p_deltaTime;
+	}
 
 	void LabWork2::render()
 	{
@@ -144,7 +147,15 @@ namespace M3D_ISICG
 	void LabWork2::displayUI()
 	{
 		ImGui::Begin( "Settings lab work 2" );
-		ImGui::Text( "No setting available!" );
+		//ImGui::Text( "No setting available!" );
+		if (ImGui::SliderFloat( "Luminosité", &brightness, 0.0f, 1.0f )){
+			glProgramUniform1f( program, brightnessLoc, brightness );	
+		}
+
+		if(ImGui::ColorEdit3( "Couleur de fond", &_bgColor.x )){
+			glClearColor( _bgColor.x, _bgColor.y, _bgColor.z, _bgColor.w );
+		}
+
 		ImGui::End();
 	}
 
