@@ -434,4 +434,6 @@ CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.o: \
  /usr/include/c++/13/bits/stl_vector.h \
  /usr/include/c++/13/bits/stl_bvector.h \
  /usr/include/c++/13/bits/vector.tcc \
- /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_2/lab_work_2.hpp
+ /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_2/lab_work_2.hpp \
+ /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_3/lab_work_3.hpp \
+ /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/camera.hpp

@@ -80,7 +80,7 @@
 			"compileCommandFragments" : 
 			[
 				{
-					"fragment" : "-std=gnu++17"
+					"fragment" : "-g -std=gnu++17"
 				}
 			],
 			"includes" : 
@@ -143,15 +143,22 @@
 				6,
 				7,
 				8,
-				10,
+				9,
 				11,
 				12,
 				13,
 				14,
-				15
+				15,
+				16
 			]
 		},
 		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g"
+				}
+			],
 			"includes" : 
 			[
 				{
@@ -195,7 +202,7 @@
 			"language" : "C",
 			"sourceIndexes" : 
 			[
-				9
+				10
 			]
 		}
 	],
@@ -204,6 +211,10 @@
 	{
 		"commandFragments" : 
 		[
+			{
+				"fragment" : "-g",
+				"role" : "flags"
+			},
 			{
 				"fragment" : "",
 				"role" : "flags"
@@ -264,7 +275,8 @@
 				12,
 				13,
 				14,
-				15
+				15,
+				16
 			]
 		}
 	],
@@ -310,6 +322,12 @@
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
 			"path" : "src/lab_works/lab_work_2/lab_work_2.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/lab_works/lab_work_3/lab_work_3.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{

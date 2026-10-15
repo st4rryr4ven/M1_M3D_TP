@@ -80,10 +80,12 @@ namespace M3D_ISICG
 
 	void Camera::_computeViewMatrix()
 	{ 
+		_viewMatrix = glm::lookAt( _position, _position - _invDirection, _up );
 	}
 
 	void Camera::_computeProjectionMatrix()
 	{
+		_projectionMatrix = glm::perspective( glm::radians( _fovy ), _aspectRatio, 0.1f, 100.f );
 	}
 
 	void Camera::_updateVectors()
