@@ -513,6 +513,30 @@ src/lab_works/lab_work_4/lab_work_4.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/M3D_ISICG.dir/build.make CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.s
 .PHONY : src/lab_works/lab_work_4/lab_work_4.cpp.s
 
+src/lab_works/lab_work_5/lab_work_5.o: src/lab_works/lab_work_5/lab_work_5.cpp.o
+.PHONY : src/lab_works/lab_work_5/lab_work_5.o
+
+# target to build an object file
+src/lab_works/lab_work_5/lab_work_5.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/M3D_ISICG.dir/build.make CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.o
+.PHONY : src/lab_works/lab_work_5/lab_work_5.cpp.o
+
+src/lab_works/lab_work_5/lab_work_5.i: src/lab_works/lab_work_5/lab_work_5.cpp.i
+.PHONY : src/lab_works/lab_work_5/lab_work_5.i
+
+# target to preprocess a source file
+src/lab_works/lab_work_5/lab_work_5.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/M3D_ISICG.dir/build.make CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.i
+.PHONY : src/lab_works/lab_work_5/lab_work_5.cpp.i
+
+src/lab_works/lab_work_5/lab_work_5.s: src/lab_works/lab_work_5/lab_work_5.cpp.s
+.PHONY : src/lab_works/lab_work_5/lab_work_5.s
+
+# target to generate assembly for a file
+src/lab_works/lab_work_5/lab_work_5.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/M3D_ISICG.dir/build.make CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.s
+.PHONY : src/lab_works/lab_work_5/lab_work_5.cpp.s
+
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -618,6 +642,9 @@ help:
 	@echo "... src/lab_works/lab_work_4/lab_work_4.o"
 	@echo "... src/lab_works/lab_work_4/lab_work_4.i"
 	@echo "... src/lab_works/lab_work_4/lab_work_4.s"
+	@echo "... src/lab_works/lab_work_5/lab_work_5.o"
+	@echo "... src/lab_works/lab_work_5/lab_work_5.i"
+	@echo "... src/lab_works/lab_work_5/lab_work_5.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

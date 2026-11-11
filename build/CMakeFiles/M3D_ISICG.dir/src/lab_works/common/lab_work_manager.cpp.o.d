@@ -501,4 +501,5 @@ CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.o: \
  /usr/include/assimp/aabb.h /usr/include/assimp/light.h \
  /usr/include/assimp/camera.h /usr/include/assimp/material.h \
  /usr/include/assimp/material.inl /usr/include/assimp/anim.h \
- /usr/include/assimp/metadata.h
+ /usr/include/assimp/metadata.h \
+ /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_5/lab_work_5.hpp
