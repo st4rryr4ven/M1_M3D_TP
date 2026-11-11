@@ -29,6 +29,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.o.d"
   "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.o"
   "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.o.d"
+  "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.o"
+  "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.o.d"
   "CMakeFiles/M3D_ISICG.dir/src/main.cpp.o"
   "CMakeFiles/M3D_ISICG.dir/src/main.cpp.o.d"
   "CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.o"

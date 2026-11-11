@@ -23,6 +23,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_1/lab_work_1.cpp" "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.o" "gcc" "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.o.d"
   "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_2/lab_work_2.cpp" "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.o" "gcc" "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.o.d"
   "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_3/lab_work_3.cpp" "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.o" "gcc" "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.o.d"
+  "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_4/lab_work_4.cpp" "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.o" "gcc" "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.o.d"
   "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/main.cpp" "CMakeFiles/M3D_ISICG.dir/src/main.cpp.o" "gcc" "CMakeFiles/M3D_ISICG.dir/src/main.cpp.o.d"
   "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/utils/image.cpp" "CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.o" "gcc" "CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.o.d"
   )
