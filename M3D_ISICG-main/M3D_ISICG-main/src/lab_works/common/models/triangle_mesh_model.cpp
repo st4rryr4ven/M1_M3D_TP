@@ -289,16 +289,51 @@ namespace M3D_ISICG
 				internalFormat = GL_RGBA32F;
 			}
 
-			// Setup the texture format.
-			glTextureStorage2D( texture._id, 1, internalFormat, image._width, image._height );
-			glTextureParameteri( texture._id, GL_TEXTURE_WRAP_S, GL_REPEAT );
-			glTextureParameteri( texture._id, GL_TEXTURE_WRAP_T, GL_REPEAT );
-			glTextureParameteri( texture._id, GL_TEXTURE_MIN_FILTER, GL_NEAREST );
-			glTextureParameteri( texture._id, GL_TEXTURE_MAG_FILTER, GL_NEAREST );
+// Calculate the number of mipmap levels.
+int mipmapLevels = static_cast<int>(
+    std::floor(std::log2(std::max(image._width, image._height)))
+) + 1;
 
-			// Fill the texture.
-			glTextureSubImage2D(
-				texture._id, 0, 0, 0, image._width, image._height, format, GL_UNSIGNED_BYTE, image._pixels );
+// Setup the texture storage.
+glTextureStorage2D(
+    texture._id,
+    mipmapLevels,
+    internalFormat,
+    image._width,
+    image._height
+);
+
+glTextureParameteri(texture._id, GL_TEXTURE_WRAP_S, GL_REPEAT);
+glTextureParameteri(texture._id, GL_TEXTURE_WRAP_T, GL_REPEAT);
+
+// Trilinear interpolation for minification.
+glTextureParameteri(
+    texture._id,
+    GL_TEXTURE_MIN_FILTER,
+    GL_LINEAR_MIPMAP_LINEAR
+);
+
+glTextureParameteri(
+    texture._id,
+    GL_TEXTURE_MAG_FILTER,
+    GL_LINEAR
+);
+
+// Fill the first mipmap level.
+glTextureSubImage2D(
+    texture._id,
+    0,
+    0,
+    0,
+    image._width,
+    image._height,
+    format,
+    GL_UNSIGNED_BYTE,
+    image._pixels
+);
+
+// Generate mipmaps.
+glGenerateTextureMipmap(texture._id);
 		}
 
 		// Save loaded texture.

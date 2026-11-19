@@ -36,14 +36,47 @@ namespace M3D_ISICG
 		const GLint hasDiffuseMapLoc = glGetUniformLocation( p_glProgram, "uHasDiffuseMap" );
 		glProgramUniform1i( p_glProgram, hasDiffuseMapLoc, _material._hasDiffuseMap );
 
+
+		const GLint hasSpecularMapLoc = glGetUniformLocation( p_glProgram, "uHasSpecularMap" );
+		glProgramUniform1i( p_glProgram, hasSpecularMapLoc, _material._hasSpecularMap );
+
+		const GLint hasShininessMapLoc = glGetUniformLocation( p_glProgram, "uHasShininessMap" );
+		glProgramUniform1i( p_glProgram, hasShininessMapLoc, _material._hasShininessMap );
+
 		if (_material._hasDiffuseMap)
 		{
 			glBindTextureUnit(1, _material._diffuseMap._id);
 		}
-		
+
+		if (_material._hasSpecularMap)
+		{
+			glBindTextureUnit(3, _material._specularMap._id);
+		}
+
+		if (_material._hasShininessMap)
+		{
+			glBindTextureUnit(4, _material._shininessMap._id);
+		}
+
 		glBindVertexArray( _vao );
 		glDrawElements( GL_TRIANGLES, static_cast<GLsizei>( _indices.size() ), GL_UNSIGNED_INT, nullptr );
 		glBindVertexArray( 0 );
+
+		if (_material._hasDiffuseMap)
+		{
+			glBindTextureUnit(1, 0);
+		}
+
+		if( _material._hasSpecularMap)
+		{
+			glBindTextureUnit(3, 0);
+		}
+		if( _material._hasShininessMap)
+		{
+			glBindTextureUnit(4, 0);	
+		}
+
+
 
 	}
 

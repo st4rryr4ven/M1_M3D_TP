@@ -9,10 +9,16 @@ uniform vec3 uDiffuse;
 uniform vec3 uSpecular;
 uniform float uShininess;
 uniform vec3 uLightPos;
+
 uniform bool uHasDiffuseMap;
+uniform bool uHasSpecularMap;
+uniform bool uHasShininessMap;
 
 layout(location = 0) out vec4 fragColor;
+
 layout(binding = 1) uniform sampler2D uDiffuseMap;
+layout(binding = 3) uniform sampler2D uSpecularMap;
+layout(binding = 4) uniform sampler2D uShininessMap;
 
 void main()
 {
@@ -28,19 +34,37 @@ void main()
     float cosTheta = max(dot(N, L), 0.0);
     float cosPhi = max(dot(N, H), 0.0);
 
+    
     vec3 diffuse;
-
     if (uHasDiffuseMap)
     {
-        vec3 diffuseMapColor = texture(uDiffuseMap, vTexCoords).rgb;
-        diffuse = diffuseMapColor * cosTheta;
+        diffuse = texture(uDiffuseMap, vTexCoords).rgb * cosTheta;
     }
     else
     {
         diffuse = uDiffuse * cosTheta;
     }
 
-    vec3 specular = uSpecular * pow(cosPhi, uShininess);
+    float shininess;
+    if (uHasShininessMap)
+    {
+        shininess = texture(uShininessMap, vTexCoords).x;
+    }
+    else
+    {
+        shininess = uShininess;
+    }
+
+    vec3 specular;
+    if (uHasSpecularMap)
+    {
+        float specularValue = texture(uSpecularMap, vTexCoords).x;
+        specular = vec3(specularValue) * uSpecular * pow(cosPhi, shininess);
+    }
+    else
+    {
+        specular = uSpecular * pow(cosPhi, shininess);
+    }
 
     fragColor = vec4(uAmbient + diffuse + specular, 1.0);
 }

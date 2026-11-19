@@ -47,7 +47,7 @@ namespace M3D_ISICG
 		float _aspectRatio	= float( _screenWidth ) / _screenHeight;
 		float _fovy			= 60.f;
 		float _zNear		= 0.1f;
-		float _zFar			= 100000.f;
+		float _zFar			= 1000.f;
 
 		Mat4f _viewMatrix		= MAT4F_ID;
 		Mat4f _projectionMatrix = MAT4F_ID;

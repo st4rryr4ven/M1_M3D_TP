@@ -87,7 +87,7 @@ namespace M3D_ISICG
 		_uLightPosLoc     = glGetUniformLocation( program, "uLightPos" );
 
 		// ===== Caméra =====
-		_camera.setPosition( Vec3f( 50.f, 50.f, 50.2f ) );
+		_camera.setPosition( Vec3f( 0.f, 0.f, 0.2f ) );
 		_camera.setScreenSize( getWindowWidth(), getWindowHeight() );
 
 		glUseProgram( program );
@@ -101,9 +101,9 @@ namespace M3D_ISICG
 	void LabWork5::render()
 	{
 		glClear( GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT );
-
+	
 		const Mat4f view         = _camera.getViewMatrix();
-		const Mat4f MV           = view * _modelMatrix;
+		const Mat4f MV           = view * scale(_modelMatrix, glm::vec3(0.05f));
 		const Mat4f MVP          = _camera.getProjectionMatrix() * MV;
 		const Mat4f normalMatrix = glm::transpose( glm::inverse( MV ) );
 
