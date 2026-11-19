@@ -73,267 +73,267 @@ CMakeFiles/M3D_ISICG.dir/src/application.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.m
 CMakeFiles/M3D_ISICG.dir/src/application.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/application.cpp
 CMakeFiles/M3D_ISICG.dir/src/application.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/M3D_ISICG.dir/src/application.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/application.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/application.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/application.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/application.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/application.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/application.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/application.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/application.cpp
 
 CMakeFiles/M3D_ISICG.dir/src/application.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/src/application.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/application.cpp > CMakeFiles/M3D_ISICG.dir/src/application.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/application.cpp > CMakeFiles/M3D_ISICG.dir/src/application.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/src/application.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/src/application.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/application.cpp -o CMakeFiles/M3D_ISICG.dir/src/application.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/application.cpp -o CMakeFiles/M3D_ISICG.dir/src/application.cpp.s
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/camera.cpp
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/camera.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/camera.cpp
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/camera.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/camera.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/camera.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/camera.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.s
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/lab_work_manager.cpp
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/lab_work_manager.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/lab_work_manager.cpp
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/lab_work_manager.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/lab_work_manager.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/lab_work_manager.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/lab_work_manager.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.s
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh.cpp
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh.cpp
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.s
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh_model.cpp
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh_model.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh_model.cpp
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh_model.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh_model.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh_model.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh_model.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.s
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_1/lab_work_1.cpp
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_1/lab_work_1.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_1/lab_work_1.cpp
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_1/lab_work_1.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_1/lab_work_1.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_1/lab_work_1.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_1/lab_work_1.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.s
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_2/lab_work_2.cpp
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_2/lab_work_2.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_2/lab_work_2.cpp
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_2/lab_work_2.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_2/lab_work_2.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_2/lab_work_2.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_2/lab_work_2.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.s
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_3/lab_work_3.cpp
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_3/lab_work_3.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_3/lab_work_3.cpp
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_3/lab_work_3.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_3/lab_work_3.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_3/lab_work_3.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_3/lab_work_3.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.s
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_4/lab_work_4.cpp
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_4/lab_work_4.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_4/lab_work_4.cpp
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_4/lab_work_4.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_4/lab_work_4.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_4/lab_work_4.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_4/lab_work_4.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.s
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_5/lab_work_5.cpp
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_5/lab_work_5.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_5/lab_work_5.cpp
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_5/lab_work_5.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_5/lab_work_5.cpp > CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_5/lab_work_5.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_5/lab_work_5.cpp -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.s
 
 CMakeFiles/M3D_ISICG.dir/src/main.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/src/main.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/main.cpp
 CMakeFiles/M3D_ISICG.dir/src/main.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/M3D_ISICG.dir/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/main.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/main.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/main.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/main.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/main.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/main.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/main.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/main.cpp
 
 CMakeFiles/M3D_ISICG.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/main.cpp > CMakeFiles/M3D_ISICG.dir/src/main.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/main.cpp > CMakeFiles/M3D_ISICG.dir/src/main.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/main.cpp -o CMakeFiles/M3D_ISICG.dir/src/main.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/main.cpp -o CMakeFiles/M3D_ISICG.dir/src/main.cpp.s
 
 CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/utils/image.cpp
 CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/utils/image.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.o -MF CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/utils/image.cpp
 
 CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/utils/image.cpp > CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/utils/image.cpp > CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/utils/image.cpp -o CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/utils/image.cpp -o CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.s
 
 CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w/GL/gl3w.c
 CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building C object CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.o"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.o -MF CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.o.d -o CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w/GL/gl3w.c
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.o -MF CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.o.d -o CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w/GL/gl3w.c
 
 CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.i"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w/GL/gl3w.c > CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.i
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w/GL/gl3w.c > CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.i
 
 CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.s"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w/GL/gl3w.c -o CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.s
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w/GL/gl3w.c -o CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.s
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui.cpp
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.o -MF CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.o -MF CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui.cpp
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui.cpp > CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui.cpp > CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui.cpp -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui.cpp -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.s
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_draw.cpp
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.o -MF CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_draw.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.o -MF CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_draw.cpp
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_draw.cpp > CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_draw.cpp > CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_draw.cpp -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_draw.cpp -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.s
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_tables.cpp
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.o -MF CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_tables.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.o -MF CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_tables.cpp
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_tables.cpp > CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_tables.cpp > CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_tables.cpp -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_tables.cpp -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.s
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_widgets.cpp
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.o -MF CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_widgets.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.o -MF CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_widgets.cpp
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_widgets.cpp > CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_widgets.cpp > CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_widgets.cpp -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_widgets.cpp -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.s
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_opengl3.cpp
 CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.o -MF CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_opengl3.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.o -MF CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_opengl3.cpp
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_opengl3.cpp > CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_opengl3.cpp > CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_opengl3.cpp -o CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_opengl3.cpp -o CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.s
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.o: CMakeFiles/M3D_ISICG.dir/flags.make
 CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.o: /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_sdl.cpp
 CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.o: CMakeFiles/M3D_ISICG.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/andrea/M1_M3D_TP/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.o -MF CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_sdl.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.o -MF CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.o.d -o CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_sdl.cpp
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_sdl.cpp > CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_sdl.cpp > CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.i
 
 CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_sdl.cpp -o CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_sdl.cpp -o CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.s
 
 # Object files for target M3D_ISICG
 M3D_ISICG_OBJECTS = \

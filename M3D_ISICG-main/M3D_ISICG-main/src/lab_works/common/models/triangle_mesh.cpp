@@ -33,6 +33,14 @@ namespace M3D_ISICG
 		const GLint shininessLoc = glGetUniformLocation( p_glProgram, "uShininess" );
 		glProgramUniform1f( p_glProgram, shininessLoc, _material._shininess );
 
+		const GLint hasDiffuseMapLoc = glGetUniformLocation( p_glProgram, "uHasDiffuseMap" );
+		glProgramUniform1i( p_glProgram, hasDiffuseMapLoc, _material._hasDiffuseMap );
+
+		if (_material._hasDiffuseMap)
+		{
+			glBindTextureUnit(1, _material._diffuseMap._id);
+		}
+		
 		glBindVertexArray( _vao );
 		glDrawElements( GL_TRIANGLES, static_cast<GLsizei>( _indices.size() ), GL_UNSIGNED_INT, nullptr );
 		glBindVertexArray( 0 );
@@ -49,6 +57,7 @@ namespace M3D_ISICG
 		glDeleteVertexArrays( 1, &_vao );
 		glDeleteBuffers( 1, &_vbo );
 		glDeleteBuffers( 1, &_ebo );
+		glBindTextureUnit( 1, 0 );
 	}
 
 	void TriangleMesh::_setupGL()

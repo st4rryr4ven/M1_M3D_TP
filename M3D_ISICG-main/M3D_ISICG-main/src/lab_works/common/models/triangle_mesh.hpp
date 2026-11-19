@@ -32,7 +32,7 @@ namespace M3D_ISICG
 		float _shininess = 0.f;
 
 		bool _hasAmbientMap	  = false;
-		bool _hasDiffuseMap	  = false;
+		bool _hasDiffuseMap	  = true;
 		bool _hasSpecularMap  = false;
 		bool _hasShininessMap = false;
 
