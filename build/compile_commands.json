@@ -1,0 +1,116 @@
+[
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/src/application.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/application.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/application.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/src/application.cpp.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/camera.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/camera.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/src/lab_works/common/camera.cpp.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/lab_work_manager.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/lab_work_manager.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/src/lab_works/common/lab_work_manager.cpp.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh.cpp.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh_model.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/common/models/triangle_mesh_model.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/src/lab_works/common/models/triangle_mesh_model.cpp.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_1/lab_work_1.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_1/lab_work_1.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_1/lab_work_1.cpp.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_2/lab_work_2.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_2/lab_work_2.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_2/lab_work_2.cpp.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_3/lab_work_3.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_3/lab_work_3.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_3/lab_work_3.cpp.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_4/lab_work_4.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_4/lab_work_4.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_4/lab_work_4.cpp.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_5/lab_work_5.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works/lab_work_5/lab_work_5.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/src/lab_works/lab_work_5/lab_work_5.cpp.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/src/main.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/main.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/main.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/utils/image.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/utils/image.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/src/utils/image.cpp.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/gcc  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -o CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w/GL/gl3w.c",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w/GL/gl3w.c",
+  "output": "CMakeFiles/M3D_ISICG.dir/lib/gl3w/GL/gl3w.c.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui.cpp.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_draw.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_draw.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_draw.cpp.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_tables.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_tables.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_tables.cpp.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_widgets.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/imgui_widgets.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/lib/imgui/imgui_widgets.cpp.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_opengl3.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_opengl3.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_opengl3.cpp.o"
+},
+{
+  "directory": "/home/andrea/M1_M3D_TP/build",
+  "command": "/usr/bin/g++  -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.o -c /home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_sdl.cpp",
+  "file": "/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends/imgui_impl_sdl.cpp",
+  "output": "CMakeFiles/M3D_ISICG.dir/lib/imgui/backends/imgui_impl_sdl.cpp.o"
+}
+]

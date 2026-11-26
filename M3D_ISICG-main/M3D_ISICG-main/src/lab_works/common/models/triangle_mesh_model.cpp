@@ -138,6 +138,12 @@ namespace M3D_ISICG
 					  << indices.size() / 3 << " triangles, " //
 					  << vertices.size() << " vertices." << std::endl;
 		}
+
+		std :: partition ( _meshes . begin (), _meshes . end (), []( const TriangleMesh & p_mesh ) -> bool
+		{
+			return p_mesh._material._isOpaque ;
+		}
+		);
 	}
 
 	Material TriangleMeshModel::_loadMaterial( const aiMaterial * const p_mtl )
@@ -214,6 +220,23 @@ namespace M3D_ISICG
 		else if ( p_mtl->Get( AI_MATKEY_SHININESS, shininess ) == AI_SUCCESS ) // else Material ?
 		{
 			material._shininess = shininess;
+		}
+		// ===================================================== NORMAL MAP
+		// Le matériau possède-t-il au moins une texture de type "normales" ?
+		if ( p_mtl->GetTextureCount( aiTextureType_NORMALS ) > 0 )
+		{
+			p_mtl->GetTexture( aiTextureType_NORMALS, 0, &texturePath );
+			texture = _loadTexture( texturePath, "normal" );
+
+			if ( texture._id != GL_INVALID_INDEX )
+			{
+				material._normalMap	   = texture;
+				material._hasNormalMap = true;
+			}
+		}
+
+		if(p_mtl->GetTextureCount(aiTextureType_OPACITY) >0){
+			material._isOpaque = false;
 		}
 
 		// =====================================================

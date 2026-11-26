@@ -24,6 +24,8 @@ namespace M3D_ISICG
 		// ===== Modèle =====
 		_triangleMeshModel.load( "sponza", "src/lab_works/common/models/sponza/sponza.obj" );
 
+		_modelMatrix = _triangleMeshModel._transformation;
+
 		// ===== Shaders =====
 		const std::string vertexShaderStr	= readFile( _shaderFolder + "lw5.vert" );
 		const std::string fragmentShaderStr = readFile( _shaderFolder + "lw5.frag" );
@@ -68,6 +70,8 @@ namespace M3D_ISICG
 		glAttachShader( program, vertexShader );
 		glAttachShader( program, fragmentShader );
 		glLinkProgram( program );
+		//glEnable(GL_BLEND);
+		//glBlendFunc( GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA );
 
 		GLint linked;
 		glGetProgramiv( program, GL_LINK_STATUS, &linked );
@@ -102,8 +106,8 @@ namespace M3D_ISICG
 	{
 		glClear( GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT );
 	
-		const Mat4f view         = _camera.getViewMatrix();
-		const Mat4f MV           = view * scale(_modelMatrix, glm::vec3(0.05f));
+		const Mat4f &view        = _camera.getViewMatrix();
+		const Mat4f MV           = view * scale(_modelMatrix, glm::vec3(0.005f));
 		const Mat4f MVP          = _camera.getProjectionMatrix() * MV;
 		const Mat4f normalMatrix = glm::transpose( glm::inverse( MV ) );
 

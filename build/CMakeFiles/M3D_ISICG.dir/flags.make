@@ -7,11 +7,11 @@ C_DEFINES =
 
 C_INCLUDES = -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2
 
-C_FLAGS = 
+C_FLAGS = -g
 
 CXX_DEFINES = 
 
 CXX_INCLUDES = -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/src/lab_works -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/gl3w -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/glm -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/stb -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui -I/home/andrea/M1_M3D_TP/M3D_ISICG-main/M3D_ISICG-main/lib/imgui/backends -isystem /usr/include/SDL2
 
-CXX_FLAGS = -std=gnu++17
+CXX_FLAGS = -g -std=gnu++17
 

@@ -43,6 +43,9 @@ namespace M3D_ISICG
 		const GLint hasShininessMapLoc = glGetUniformLocation( p_glProgram, "uHasShininessMap" );
 		glProgramUniform1i( p_glProgram, hasShininessMapLoc, _material._hasShininessMap );
 
+		const GLint hasNormalMalLoc = glGetUniformLocation(p_glProgram, "uHasNormalMap");
+		glProgramUniform1i(p_glProgram, hasNormalMalLoc, _material._hasNormalMap);
+
 		if (_material._hasDiffuseMap)
 		{
 			glBindTextureUnit(1, _material._diffuseMap._id);
@@ -56,6 +59,11 @@ namespace M3D_ISICG
 		if (_material._hasShininessMap)
 		{
 			glBindTextureUnit(4, _material._shininessMap._id);
+		}
+
+		if(_material._hasNormalMap)
+		{
+			glBindTextureUnit(5,_material._normalMap._id);
 		}
 
 		glBindVertexArray( _vao );
@@ -75,8 +83,10 @@ namespace M3D_ISICG
 		{
 			glBindTextureUnit(4, 0);	
 		}
-
-
+		if(_material._hasNormalMap)
+		{
+			glBindTexture(5,0);
+		}
 
 	}
 
