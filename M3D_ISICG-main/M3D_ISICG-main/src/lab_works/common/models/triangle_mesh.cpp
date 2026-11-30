@@ -36,6 +36,8 @@ namespace M3D_ISICG
 		const GLint hasDiffuseMapLoc = glGetUniformLocation( p_glProgram, "uHasDiffuseMap" );
 		glProgramUniform1i( p_glProgram, hasDiffuseMapLoc, _material._hasDiffuseMap );
 
+		const GLint hasAmbientMapLoc = glGetUniformLocation( p_glProgram, "uHasAmbientMap" );
+		glProgramUniform1i( p_glProgram, hasAmbientMapLoc, _material._hasAmbientMap );
 
 		const GLint hasSpecularMapLoc = glGetUniformLocation( p_glProgram, "uHasSpecularMap" );
 		glProgramUniform1i( p_glProgram, hasSpecularMapLoc, _material._hasSpecularMap );
@@ -49,6 +51,11 @@ namespace M3D_ISICG
 		if (_material._hasDiffuseMap)
 		{
 			glBindTextureUnit(1, _material._diffuseMap._id);
+		}
+
+		if (_material._hasAmbientMap)
+		{
+			glBindTextureUnit(2, _material._ambientMap._id);
 		}
 
 		if (_material._hasSpecularMap)
@@ -75,6 +82,11 @@ namespace M3D_ISICG
 			glBindTextureUnit(1, 0);
 		}
 
+		if (_material._hasAmbientMap)
+		{
+			glBindTextureUnit(2, 0);
+		}
+
 		if( _material._hasSpecularMap)
 		{
 			glBindTextureUnit(3, 0);
@@ -85,7 +97,7 @@ namespace M3D_ISICG
 		}
 		if(_material._hasNormalMap)
 		{
-			glBindTexture(5,0);
+			glBindTextureUnit(5,0);
 		}
 
 	}
@@ -104,37 +116,38 @@ namespace M3D_ISICG
 	}
 
 	void TriangleMesh::_setupGL()
-{
-	glCreateBuffers( 1, &_vbo );
-	glNamedBufferData( _vbo, _vertices.size() * sizeof( Vertex ), _vertices.data(), GL_STATIC_DRAW );
+	{
+		glCreateBuffers( 1, &_vbo );
+		glNamedBufferData( _vbo, _vertices.size() * sizeof( Vertex ), _vertices.data(), GL_STATIC_DRAW );
 
-	glCreateBuffers( 1, &_ebo );
-	glNamedBufferData( _ebo, _indices.size() * sizeof( unsigned int ), _indices.data(), GL_STATIC_DRAW );
+		glCreateBuffers( 1, &_ebo );
+		glNamedBufferData( _ebo, _indices.size() * sizeof( unsigned int ), _indices.data(), GL_STATIC_DRAW );
 
-	glCreateVertexArrays( 1, &_vao );
+		glCreateVertexArrays( 1, &_vao );
 
-	glVertexArrayVertexBuffer( _vao, 0, _vbo, 0, sizeof( Vertex ) );
+		glVertexArrayVertexBuffer( _vao, 0, _vbo, 0, sizeof( Vertex ) );
 
-	glEnableVertexArrayAttrib( _vao, 0 );
-	glVertexArrayAttribFormat( _vao, 0, 3, GL_FLOAT, GL_FALSE, offsetof( Vertex, _position ) );
-	glVertexArrayAttribBinding( _vao, 0, 0 );
+		glEnableVertexArrayAttrib( _vao, 0 );
+		glVertexArrayAttribFormat( _vao, 0, 3, GL_FLOAT, GL_FALSE, offsetof( Vertex, _position ) );
+		glVertexArrayAttribBinding( _vao, 0, 0 );
 
-	glEnableVertexArrayAttrib( _vao, 1 );
-	glVertexArrayAttribFormat( _vao, 1, 3, GL_FLOAT, GL_FALSE, offsetof( Vertex, _normal ) );
-	glVertexArrayAttribBinding( _vao, 1, 0 );
+		glEnableVertexArrayAttrib( _vao, 1 );
+		glVertexArrayAttribFormat( _vao, 1, 3, GL_FLOAT, GL_FALSE, offsetof( Vertex, _normal ) );
+		glVertexArrayAttribBinding( _vao, 1, 0 );
 
-	glEnableVertexArrayAttrib( _vao, 2 );
-	glVertexArrayAttribFormat( _vao, 2, 2, GL_FLOAT, GL_FALSE, offsetof( Vertex, _texCoords ) );
-	glVertexArrayAttribBinding( _vao, 2, 0 );
+		glEnableVertexArrayAttrib( _vao, 2 );
+		glVertexArrayAttribFormat( _vao, 2, 2, GL_FLOAT, GL_FALSE, offsetof( Vertex, _texCoords ) );
+		glVertexArrayAttribBinding( _vao, 2, 0 );
 
-	glEnableVertexArrayAttrib( _vao, 3 );
-	glVertexArrayAttribFormat( _vao, 3, 3, GL_FLOAT, GL_FALSE, offsetof( Vertex, _tangent ) );
-	glVertexArrayAttribBinding( _vao, 3, 0 );
+		glEnableVertexArrayAttrib( _vao, 3 );
+		glVertexArrayAttribFormat( _vao, 3, 3, GL_FLOAT, GL_FALSE, offsetof( Vertex, _tangent ) );
+		glVertexArrayAttribBinding( _vao, 3, 0 );
 
-	glEnableVertexArrayAttrib( _vao, 4 );
-	glVertexArrayAttribFormat( _vao, 4, 3, GL_FLOAT, GL_FALSE, offsetof( Vertex, _bitangent ) );
-	glVertexArrayAttribBinding( _vao, 4, 0 );
+		glEnableVertexArrayAttrib( _vao, 4 );
+		glVertexArrayAttribFormat( _vao, 4, 3, GL_FLOAT, GL_FALSE, offsetof( Vertex, _bitangent ) );
+		glVertexArrayAttribBinding( _vao, 4, 0 );
 
-	glVertexArrayElementBuffer( _vao, _ebo );
-}
+		glVertexArrayElementBuffer( _vao, _ebo );
+	}
+	
 } // namespace M3D_ISICG
