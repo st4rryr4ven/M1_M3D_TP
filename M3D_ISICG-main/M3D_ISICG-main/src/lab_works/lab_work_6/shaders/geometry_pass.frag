@@ -47,7 +47,9 @@ void main()
     vec3 diffuse;
     if (uHasDiffuseMap)
     {
-        diffuse = texture(uDiffuseMap, vTexCoords).rgb;
+        //diffuse = texture(uDiffuseMap, vTexCoords).rgb;
+        //pour corriger gamma :
+        diffuse = pow( texture( uDiffuseMap, vTexCoords ).rgb, vec3( 2.2 ) );
     }
     else
     {
@@ -57,7 +59,8 @@ void main()
     vec3 ambient;
     if (uHasAmbientMap)
     {
-        ambient = texture(uAmbientMap, vTexCoords).rgb;
+        //ambient = texture(uAmbientMap, vTexCoords).rgb;
+        ambient = pow( texture( uAmbientMap, vTexCoords ).rgb, vec3( 2.2 ) );
     }
     else
     {

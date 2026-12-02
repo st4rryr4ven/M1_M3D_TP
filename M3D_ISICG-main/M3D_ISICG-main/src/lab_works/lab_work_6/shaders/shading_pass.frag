@@ -40,6 +40,6 @@ void main()
         specular = dataSpecularColor * pow( cosPhi, dataSpecularShininess );
     }
 
-    color = vec4(dataAmbient + diffuse + specular, 1.0);
+    color = vec4(0.1 *dataAmbient + diffuse + specular, 1.0);
 
 }

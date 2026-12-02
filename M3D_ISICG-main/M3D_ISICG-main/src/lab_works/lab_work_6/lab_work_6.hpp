@@ -28,7 +28,9 @@ namespace M3D_ISICG
 		bool initShadingPassProgram();
 		void createQuad();
 		void shadingPass();
-
+		bool prepareGammaFbo();
+		void gammaPass();
+		bool initGammaPassProgram();
 
 	  private:
 		// ================ Scene data.
@@ -43,12 +45,17 @@ namespace M3D_ISICG
 
 		// ================ GL data.
 		GLuint _geometryPassProgram = GL_INVALID_INDEX;
-		GLuint _shadingPassProgram = GL_INVALID_INDEX;
+		GLuint _shadingPassProgram 	= GL_INVALID_INDEX;
+		GLuint _gammaPassProgram 	= GL_INVALID_INDEX;
 		std::vector<Vec2f> positionTriangle;
 		std::vector<GLuint> indicesSommets;
-		GLuint vbo	       = GL_INVALID_INDEX;
-		GLuint vao	       = GL_INVALID_INDEX;
-		GLuint ebo	       = GL_INVALID_INDEX;
+		GLuint vbo	       		= GL_INVALID_INDEX;
+		GLuint vao	       		= GL_INVALID_INDEX;
+		GLuint ebo	       		= GL_INVALID_INDEX;
+		GLuint _fbo        		= 0;
+		GLuint _fboGamma        = 0;
+		GLuint _fboGammaTexture = 0;
+
 		// ================
 
 		// ================ Settings.
@@ -72,9 +79,6 @@ namespace M3D_ISICG
 
 		// Identifiants OpenGL des six textures, initialisés à 0 (aucune texture).
 		GLuint _gBufferTextures[ GB_COUNT ] = { 0 };
-		GLuint _fbo                         = 0;
-
-
 
 		static const std::string _shaderFolder;
 	};

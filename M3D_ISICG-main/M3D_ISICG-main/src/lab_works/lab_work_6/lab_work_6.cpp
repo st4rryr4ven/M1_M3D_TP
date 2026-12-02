@@ -29,8 +29,14 @@ namespace M3D_ISICG
 
 		if(_shadingPassProgram != GL_INVALID_INDEX)
 			glDeleteProgram(_shadingPassProgram);
+
+		if(_gammaPassProgram != GL_INVALID_INDEX)
+			glDeleteProgram(_gammaPassProgram);
+			
 		glDeleteFramebuffers( 1, &_fbo );
+		glDeleteFramebuffers( 1, &_fboGamma );
     	glDeleteTextures( GB_COUNT, _gBufferTextures );
+		glDeleteTextures( 1, &_fboGammaTexture );
 	}
 
 	bool LabWork6::init()
@@ -51,9 +57,16 @@ namespace M3D_ISICG
 			return false;
 		}
 
+		if(!initGammaPassProgram()){
+			return false;
+		}
+
 		createQuad();
 
 		if ( !prepareGBuffer() )
+			return false;
+
+		if( !prepareGammaFbo() )
 			return false;
 
 		// ===== Caméra =====
@@ -73,6 +86,8 @@ namespace M3D_ISICG
 		geometryPass();
 
 		shadingPass();
+
+		gammaPass();
 
 		//pour tester la geometry pass
 		//glNamedFramebufferReadBuffer( _fbo, GL_COLOR_ATTACHMENT3 ); // diffuse
@@ -338,7 +353,7 @@ namespace M3D_ISICG
 	void LabWork6::shadingPass()
 	{
 		glDisable(GL_DEPTH_TEST);
-		glBindFramebuffer(GL_DRAW_FRAMEBUFFER, 0);
+		glBindFramebuffer(GL_DRAW_FRAMEBUFFER, _fboGamma);
 
 		glClear(GL_COLOR_BUFFER_BIT);
 
@@ -357,6 +372,107 @@ namespace M3D_ISICG
 		glBindVertexArray( 0 );
 
 	}
+
+	bool LabWork6::prepareGammaFbo()
+	{
+		
+        glCreateFramebuffers( 1, &_fboGamma );
+        glCreateTextures( GL_TEXTURE_2D, 1, &_fboGammaTexture );
+		glTextureStorage2D( _fboGammaTexture, 1, GL_RGBA32F, _windowWidth, _windowHeight );
+		glTextureParameteri( _fboGammaTexture, GL_TEXTURE_MIN_FILTER, GL_NEAREST );
+		glTextureParameteri( _fboGammaTexture, GL_TEXTURE_MAG_FILTER, GL_NEAREST );
+
+		glNamedFramebufferTexture( _fboGamma, GL_COLOR_ATTACHMENT0, _fboGammaTexture, 0 );
+
+		if ( glCheckNamedFramebufferStatus( _fboGamma, GL_DRAW_FRAMEBUFFER ) != GL_FRAMEBUFFER_COMPLETE )
+		{
+			std::cerr << "Erreur : FBO du Gamma incomplet" << std::endl;
+			return false;
+		}
+
+		return true;
+	}
+
+	void LabWork6::gammaPass()
+	{
+		glDisable(GL_DEPTH_TEST);
+		glBindFramebuffer(GL_DRAW_FRAMEBUFFER, 0);
+
+		glClear(GL_COLOR_BUFFER_BIT);
+
+		glBindTextureUnit(0, _fboGammaTexture);
+
+		glUseProgram(_gammaPassProgram);
+
+		glBindVertexArray(vao);
+		glDrawElements( GL_TRIANGLES, 6, GL_UNSIGNED_INT, 0 );
+		glBindVertexArray( 0 );
+	}
+
+	bool LabWork6::initGammaPassProgram()
+	{
+		// ===== Shaders =====
+		const std::string vertexShaderStr	= readFile( _shaderFolder + "shading_pass.vert" );
+		const std::string fragmentShaderStr = readFile( _shaderFolder + "gamma_pass.frag" );
+
+		const GLuint vertexShader	= glCreateShader( GL_VERTEX_SHADER );
+		const GLuint fragmentShader = glCreateShader( GL_FRAGMENT_SHADER );
+
+		const GLchar * vSrc = vertexShaderStr.c_str();
+		const GLchar * fSrc = fragmentShaderStr.c_str();
+
+		glShaderSource( vertexShader, 1, &vSrc, NULL );
+		glShaderSource( fragmentShader, 1, &fSrc, NULL );
+
+		glCompileShader( vertexShader );
+		glCompileShader( fragmentShader );
+
+		GLint  compiled;
+		GLchar log[ 1024 ];
+
+		glGetShaderiv( vertexShader, GL_COMPILE_STATUS, &compiled );
+		if ( !compiled )
+		{
+			glGetShaderInfoLog( vertexShader, sizeof( log ), NULL, log );
+			glDeleteShader( vertexShader );
+			glDeleteShader( fragmentShader );
+			std::cerr << "Error compiling vertex shader: " << log << std::endl;
+			return false;
+		}
+
+		glGetShaderiv( fragmentShader, GL_COMPILE_STATUS, &compiled );
+		if ( !compiled )
+		{
+			glGetShaderInfoLog( fragmentShader, sizeof( log ), NULL, log );
+			glDeleteShader( vertexShader );
+			glDeleteShader( fragmentShader );
+			std::cerr << "Error compiling fragment shader: " << log << std::endl;
+			return false;
+		}
+
+		// ===== Programme =====
+		_gammaPassProgram = glCreateProgram();
+		glAttachShader( _gammaPassProgram, vertexShader );
+		glAttachShader( _gammaPassProgram, fragmentShader );
+		glLinkProgram( _gammaPassProgram);
+		
+		
+        
+		GLint linked;
+		glGetProgramiv( _gammaPassProgram, GL_LINK_STATUS, &linked );
+		glDeleteShader( vertexShader );
+		glDeleteShader( fragmentShader );
+		
+		if ( !linked )
+		{
+			glGetProgramInfoLog( _gammaPassProgram, sizeof( log ), NULL, log );
+			std::cerr << "Error linking gamma pass program: " << log << std::endl;
+			return false;
+		}
+
+		return true;
+	}
+	
 
 	
 
